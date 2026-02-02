@@ -1,0 +1,6 @@
+const YOUR_COMPUTER_IP = '192.168.0.101'; // UPDATE THIS WITH YOUR ACTUAL IP!
+
+export const config = {
+  API_URL: `http://${YOUR_COMPUTER_IP}:3000`,
+  SOCKET_URL: `http://${YOUR_COMPUTER_IP}:3000`,
+};
