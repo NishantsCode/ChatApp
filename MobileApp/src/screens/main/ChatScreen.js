@@ -90,13 +90,25 @@ const ChatHeader = ({ user, navigation, onlineUsers }) => {
         <View style={styles.headerActions}>
           <TouchableOpacity
             style={styles.headerButton}
-            onPress={() => console.log('Voice call')}
+            onPress={() => {
+              Alert.alert(
+                'Not Implemented',
+                'Voice calling feature is not implemented yet. This feature will be available in a future update.',
+                [{ text: 'OK' }]
+              );
+            }}
           >
             <Ionicons name="call-outline" size={22} color={colors.text} />
           </TouchableOpacity>
           <TouchableOpacity
             style={styles.headerButton}
-            onPress={() => console.log('Video call')}
+            onPress={() => {
+              Alert.alert(
+                'Not Implemented',
+                'Video calling feature is not implemented yet. This feature will be available in a future update.',
+                [{ text: 'OK' }]
+              );
+            }}
           >
             <Ionicons name="videocam-outline" size={22} color={colors.text} />
           </TouchableOpacity>

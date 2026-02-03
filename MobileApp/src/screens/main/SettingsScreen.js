@@ -109,13 +109,25 @@ const SettingsScreen = () => {
           icon: 'lock-closed-outline',
           title: 'Privacy Policy',
           type: 'link',
-          onPress: () => {},
+          onPress: () => {
+            Alert.alert(
+              'Not Implemented',
+              'Privacy Policy page is not implemented yet. This feature will be available in a future update.',
+              [{ text: 'OK' }]
+            );
+          },
         },
         {
           icon: 'document-text-outline',
           title: 'Terms of Service',
           type: 'link',
-          onPress: () => {},
+          onPress: () => {
+            Alert.alert(
+              'Not Implemented',
+              'Terms of Service page is not implemented yet. This feature will be available in a future update.',
+              [{ text: 'OK' }]
+            );
+          },
         },
       ],
     },

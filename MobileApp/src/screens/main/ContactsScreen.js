@@ -10,6 +10,7 @@ import {
   StatusBar,
   Platform,
   Image,
+  Alert,
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { userApi } from '../../services/api/userApi';
@@ -25,6 +26,15 @@ const ContactsScreen = ({ navigation }) => {
   const [searchQuery, setSearchQuery] = useState('');
   const [loading, setLoading] = useState(false);
   const [onlineUsers, setOnlineUsers] = useState([]);
+
+  // Show not implemented alert
+  useEffect(() => {
+    Alert.alert(
+      'Feature Notice',
+      'This is the Contacts/Calls tab. Voice and video calling features are not implemented yet. You can still search for users and start chatting with them.',
+      [{ text: 'OK' }]
+    );
+  }, []);
 
   useEffect(() => {
     loadUsers();

@@ -13,6 +13,7 @@ import {
   FlatList,
   Modal,
   Linking,
+  Alert,
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { Video } from 'expo-av';
@@ -278,14 +279,26 @@ const UserProfileScreen = ({ route, navigation }) => {
 
             <TouchableOpacity
               style={styles.secondaryActionButton}
-              onPress={() => console.log('Voice call')}
+              onPress={() => {
+                Alert.alert(
+                  'Not Implemented',
+                  'Voice calling feature is not implemented yet. This feature will be available in a future update.',
+                  [{ text: 'OK' }]
+                );
+              }}
             >
               <Ionicons name="call" size={20} color={colors.primary} />
             </TouchableOpacity>
 
             <TouchableOpacity
               style={styles.secondaryActionButton}
-              onPress={() => console.log('Video call')}
+              onPress={() => {
+                Alert.alert(
+                  'Not Implemented',
+                  'Video calling feature is not implemented yet. This feature will be available in a future update.',
+                  [{ text: 'OK' }]
+                );
+              }}
             >
               <Ionicons name="videocam" size={20} color={colors.primary} />
             </TouchableOpacity>
@@ -369,12 +382,30 @@ const UserProfileScreen = ({ route, navigation }) => {
 
           {/* Danger Zone */}
           <View style={styles.dangerSection}>
-            <TouchableOpacity style={styles.dangerButton}>
+            <TouchableOpacity 
+              style={styles.dangerButton}
+              onPress={() => {
+                Alert.alert(
+                  'Not Implemented',
+                  'Block user feature is not implemented yet. This feature will be available in a future update.',
+                  [{ text: 'OK' }]
+                );
+              }}
+            >
               <Ionicons name="ban-outline" size={20} color={colors.error} />
               <Text style={styles.dangerButtonText}>Block User</Text>
             </TouchableOpacity>
             
-            <TouchableOpacity style={styles.dangerButton}>
+            <TouchableOpacity 
+              style={styles.dangerButton}
+              onPress={() => {
+                Alert.alert(
+                  'Not Implemented',
+                  'Report user feature is not implemented yet. This feature will be available in a future update.',
+                  [{ text: 'OK' }]
+                );
+              }}
+            >
               <Ionicons name="flag-outline" size={20} color={colors.error} />
               <Text style={styles.dangerButtonText}>Report User</Text>
             </TouchableOpacity>

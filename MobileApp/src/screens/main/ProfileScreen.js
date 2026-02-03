@@ -59,12 +59,24 @@ const ProfileScreen = ({ navigation }) => {
     {
       icon: 'help-circle-outline',
       title: 'Help & Support',
-      onPress: () => {},
+      onPress: () => {
+        Alert.alert(
+          'Not Implemented',
+          'Help & Support page is not implemented yet. For assistance, please contact the app administrator.',
+          [{ text: 'OK' }]
+        );
+      },
     },
     {
       icon: 'information-circle-outline',
       title: 'About',
-      onPress: () => {},
+      onPress: () => {
+        Alert.alert(
+          'About ChatSphere',
+          'ChatSphere v1.0.0\n\nA modern real-time chat application.\n\nBuilt with React Native and Expo.',
+          [{ text: 'OK' }]
+        );
+      },
     },
     {
       icon: 'log-out-outline',
