@@ -12,7 +12,8 @@
       "backgroundColor": "#0F1828"
     },
     "assetBundlePatterns": [
-      "**/*"
+      "**/*",
+      "node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/*.ttf"
     ],
     "ios": {
       "supportsTablet": true,
@@ -29,10 +30,30 @@
         "android.permission.READ_EXTERNAL_STORAGE",
         "android.permission.WRITE_EXTERNAL_STORAGE",
         "android.permission.READ_MEDIA_IMAGES"
-      ]
+      ],
+      "splash": {
+        "image": "./assets/splash.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#0F1828"
+      }
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
+    "plugins": [
+      "expo-font",
+      "expo-asset",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#0F1828"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "cec6f9c8-8d2c-480d-a616-904590bb978e"
+      }
     }
   }
 }

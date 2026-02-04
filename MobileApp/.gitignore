@@ -65,5 +65,10 @@ web-build/
 
 *.md
 
-.expo
+# .expo directory
+.expo/
+.expo-shared/
+
+# Environment
 .env
+.env.local
